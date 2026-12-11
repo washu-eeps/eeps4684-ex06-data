@@ -65,8 +65,9 @@ def main() -> None:
         from pathlib import Path
         import re
 
-        received = files.upload()
+        archive_path = None
         uploaded = {}
+        received = files.upload()
         required_files = ("m3c2.asc", "c2c.asc")
         for required in required_files:
             stem = Path(required).stem
